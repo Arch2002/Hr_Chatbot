@@ -1,0 +1,225 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Rachel Kim",
+      "skills": [
+        "Java",
+        "Spring Framework",
+        "Microservices",
+        "Database Design"
+      ],
+      "experience_years": 8,
+      "projects": [
+        "Financial Trading Platform",
+        "Banking API System",
+        "Payment Gateway"
+      ],
+      "availability": "available",
+      "specialization": "Enterprise Java Development",
+      "location": "Denver"
+    },
+    {
+      "id": 2,
+      "name": "Marcus Williams",
+      "skills": ["React", "JavaScript", "GraphQL", "Progressive Web Apps"],
+      "experience_years": 5,
+      "projects": [
+        "E-learning Platform",
+        "Social Network UI",
+        "Real-time Chat Application"
+      ],
+      "availability": "available",
+      "specialization": "Frontend Architecture",
+      "location": "Phoenix"
+    },
+    {
+      "id": 3,
+      "name": "Sophia Johnson",
+      "skills": ["Python", "Data Science", "Pandas", "Machine Learning"],
+      "experience_years": 6,
+      "projects": [
+        "Customer Analytics Engine",
+        "Fraud Detection System",
+        "Recommendation Algorithm"
+      ],
+      "availability": "unavailable",
+      "specialization": "Data Science",
+      "location": "Atlanta"
+    },
+    {
+      "id": 4,
+      "name": "Robert Martinez",
+      "skills": ["C#", ".NET Core", "Azure", "SQL Server"],
+      "experience_years": 9,
+      "projects": [
+        "Enterprise Resource Planning",
+        "Inventory Management System",
+        "Supply Chain Analytics"
+      ],
+      "availability": "available",
+      "specialization": "Microsoft Technologies",
+      "location": "Dallas"
+    },
+    {
+      "id": 5,
+      "name": "Isabella Chen",
+      "skills": ["Flutter", "Dart", "iOS", "Android", "Mobile UI"],
+      "experience_years": 4,
+      "projects": [
+        "Food Delivery App",
+        "Fitness Tracking Application",
+        "Travel Booking Platform"
+      ],
+      "availability": "available",
+      "specialization": "Cross-Platform Mobile",
+      "location": "Las Vegas"
+    },
+    {
+      "id": 6,
+      "name": "Kevin O'Connor",
+      "skills": ["Go", "Kubernetes", "Docker", "Distributed Systems"],
+      "experience_years": 7,
+      "projects": [
+        "Container Orchestration",
+        "API Gateway Service",
+        "Monitoring Dashboard"
+      ],
+      "availability": "unavailable",
+      "specialization": "Backend Infrastructure",
+      "location": "Nashville"
+    },
+    {
+      "id": 7,
+      "name": "Aisha Sharma",
+      "skills": ["Angular", "TypeScript", "Figma", "User Experience"],
+      "experience_years": 5,
+      "projects": [
+        "Corporate Website",
+        "Admin Panel Interface",
+        "Design System Library"
+      ],
+      "availability": "available",
+      "specialization": "UI/UX Development",
+      "location": "Orlando"
+    },
+    {
+      "id": 8,
+      "name": "Christopher Brown",
+      "skills": ["Python", "TensorFlow", "Computer Vision", "AI Research"],
+      "experience_years": 6,
+      "projects": [
+        "Image Recognition System",
+        "Autonomous Vehicle AI",
+        "Predictive Maintenance"
+      ],
+      "availability": "available",
+      "specialization": "Artificial Intelligence",
+      "location": "San Diego"
+    },
+    {
+      "id": 9,
+      "name": "Natalie Taylor",
+      "skills": ["PHP", "Laravel", "MySQL", "Web Development"],
+      "experience_years": 7,
+      "projects": [
+        "Content Management System",
+        "E-commerce Backend",
+        "Booking Platform"
+      ],
+      "availability": "available",
+      "specialization": "Web Backend Development",
+      "location": "Minneapolis"
+    },
+    {
+      "id": 10,
+      "name": "Daniel Foster",
+      "skills": [
+        "Cybersecurity",
+        "Penetration Testing",
+        "Network Security",
+        "Risk Assessment"
+      ],
+      "experience_years": 10,
+      "projects": [
+        "Security Audit Framework",
+        "Vulnerability Scanner",
+        "Incident Response System"
+      ],
+      "availability": "unavailable",
+      "specialization": "Information Security",
+      "location": "Tampa"
+    },
+    {
+      "id": 11,
+      "name": "Elena Gomez",
+      "skills": ["Ruby", "Ruby on Rails", "PostgreSQL", "REST APIs"],
+      "experience_years": 6,
+      "projects": [
+        "E-commerce Platform",
+        "Subscription Service",
+        "Inventory Dashboard"
+      ],
+      "availability": "available",
+      "specialization": "Full Stack Web Development",
+      "location": "Austin"
+    },
+    {
+      "id": 12,
+      "name": "Samuel Lee",
+      "skills": ["JavaScript", "Node.js", "Express", "MongoDB"],
+      "experience_years": 5,
+      "projects": [
+        "Real-time Analytics",
+        "Chatbot Development",
+        "Microservices Architecture"
+      ],
+      "availability": "available",
+      "specialization": "Backend JavaScript Development",
+      "location": "Seattle"
+    },
+    {
+      "id": 13,
+      "name": "Priya Desai",
+      "skills": [
+        "Swift",
+        "iOS Development",
+        "Core Data",
+        "User Interface Design"
+      ],
+      "experience_years": 4,
+      "projects": [
+        "Health Monitoring App",
+        "Social Media Integration",
+        "Photo Editing Tool"
+      ],
+      "availability": "unavailable",
+      "specialization": "iOS Native Development",
+      "location": "San Francisco"
+    },
+    {
+      "id": 14,
+      "name": "Liam Nguyen",
+      "skills": ["Java", "Spring Boot", "RESTful Services", "AWS"],
+      "experience_years": 7,
+      "projects": [
+        "Cloud Migration",
+        "Payment Processing System",
+        "Order Management"
+      ],
+      "availability": "available",
+      "specialization": "Cloud-Native Java Development",
+      "location": "Chicago"
+    },
+    {
+      "id": 15,
+      "name": "Maya Patel",
+      "skills": ["Python", "Django", "PostgreSQL", "Microservices"],
+      "experience_years": 6,
+      "projects": ["SaaS Platform", "API Development", "Data Pipeline"],
+      "availability": "available",
+      "specialization": "Backend Python Development",
+      "location": "Boston"
+    }
+  ]
+}
